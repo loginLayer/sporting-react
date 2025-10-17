@@ -1,0 +1,182 @@
+[
+  {
+    "id": "1",
+    "nombre": "Camiseta de Argentina Adidas Oficial Blanca",
+    "precio": 83999,
+    "descripcion": "Camiseta titular de la selección argentina, modelo 2025, tecnología Aeroready",
+    "imagen": "/images/products/64ytf464.jpg",
+    "marca": "Adidas",
+    "category": "vestimenta"
+  },
+  {
+    "id": "2",
+    "nombre": "Camiseta de Argentina Adidas Alternativa Azul",
+    "precio": 83999,
+    "descripcion": "Versión alternativa azul con diseño moderno",
+    "imagen": "/images/products/490t90rrgh.jpg",
+    "marca": "Adidas",
+    "category": "vestimenta"
+  },
+  {
+    "id": "3",
+    "nombre": "Remera de Argentina Adidas Beige",
+    "precio": 47999,
+    "descripcion": "Remera edición especial beige de la selección argentina",
+    "imagen": "/images/products/fkgiowk885.jpg",
+    "marca": "Adidas",
+    "category": "vestimenta"
+  },
+  {
+    "id": "4",
+    "nombre": "Short de Argentina Adidas Entrenamiento Gris",
+    "precio": 59999,
+    "descripcion": "Short de entrenamiento oficial gris para fútbol",
+    "imagen": "/images/products/fkkr4754j.jpg",
+    "marca": "Adidas",
+    "category": "vestimenta"
+  },
+  {
+    "id": "5",
+    "nombre": "Zapatillas Adidas Galaxy 7 Hombre",
+    "precio": 79999,
+    "descripcion": "Zapatillas de running Galaxy 7 para hombre",
+    "imagen": "/images/products/6995475.jpg",
+    "marca": "Adidas",
+    "category": "calzado"
+  },
+  {
+    "id": "6",
+    "nombre": "Zapatillas Adidas Galaxy 7 Mujer",
+    "precio": 79999,
+    "descripcion": "Zapatillas de running Galaxy 7 para mujer",
+    "imagen": "/images/products/kfk84jgfj.jpg",
+    "marca": "Adidas",
+    "category": "calzado"
+  },
+  {
+    "id": "7",
+    "nombre": "Zapatillas Topper Enforcer Unisex Negra",
+    "precio": 65500, 
+    "descripcion": "Modelo Topper Enforcer",
+    "imagen": "/images/products/4877gj7gth.jpg",
+    "marca": "Topper",
+    "category": "calzado"
+  },
+  {
+    "id": "8",
+    "nombre": "Zapatillas Puma Caven 2.0 Abrupt",
+    "precio": 136498,
+    "descripcion": "Zapatillas Puma modelo Caven 2.0 Abrupt",
+    "imagen": "/images/products/kfjfj47rjhf.jpg",
+    "marca": "Puma",
+    "category": "calzado"
+  },
+  {
+    "id": "9",
+    "nombre": "Pelota de Fútbol Adidas Argentum League N°5",
+    "precio": 55999,
+    "descripcion": "Pelota oficial Adidas Argentum League, cosido termo",
+    "imagen": "/images/products/kfj47fhjerj.jpg",
+    "marca": "Adidas",
+    "category": "accesorios"
+  },
+  {
+    "id": "10",
+    "nombre": "Camiseta de Argentina Campeón América 2024",
+    "precio": 39999,
+    "descripcion": "Camiseta conmemorativa del título Copa América 2024",
+    "imagen": "/images/products/kk4736523.jpg",
+    "marca": "Adidas",
+    "category": "vestimenta"
+  },
+  {
+    "id": "11",
+    "nombre": "Pantalón de Chándal Nike Dri-FIT",
+    "precio": 79999,
+    "descripcion": "Pantalón técnico con tejido que absorbe el sudor",
+    "imagen": "/images/products/ir84fgjewju.avif",
+    "marca": "Nike",
+    "category": "vestimenta"
+  },
+  {
+    "id": "12",
+    "nombre": "Campera Rompeviento Puma Run Windbreaker",
+    "precio": 89999,
+    "descripcion": "Chaqueta ligera cortaviento para correr",
+    "imagen": "/images/products/76rgt2543.jfif",
+    "marca": "Puma",
+    "category": "vestimenta"
+  },
+  {
+    "id": "13",
+    "nombre": "Mochila deportiva Adidas Classic",
+    "precio": 59999,
+    "descripcion": "Mochila 20 L con compartimentos para entrenamiento",
+    "imagen": "/images/products/g7637dd.jfif",
+    "marca": "Adidas",
+    "category": "accesorios"
+  },
+  {
+    "id": "14",
+    "nombre": "Balón de Básquet Spalding TF-1000",
+    "precio": 45999,
+    "descripcion": "Balón de alta gama oficial de competición",
+    "imagen": "/images/products/ds4245e3465dg3.jpg",
+    "marca": "Spalding",
+    "category": "accesorios"
+  },
+  {
+    "id": "15",
+    "nombre": "Guantes de Arquero Reusch Attrakt",
+    "precio": 37999,
+    "descripcion": "Guantes profesionales con palma de látex",
+    "imagen": "/images/products/f53rsdy3.jpg",
+    "marca": "Reusch",
+    "category": "accesorios"
+  },
+  {
+    "id": "16",
+    "nombre": "Gorra Nike AeroBill H86 Performance",
+    "precio": 24999,
+    "descripcion": "Gorra ligera de running con buena ventilación",
+    "imagen": "/images/products/746ryf634.jpg",
+    "marca": "Nike",
+    "category": "accesorios"
+  },
+  {
+    "id": "17",
+    "nombre": "Cinta Elástica de Resistencia TheraBand",
+    "precio": 15999,
+    "descripcion": "Cinta para ejercicios de fuerza y rehabilitación",
+    "imagen": "/images/products/3435467fh4.webp",
+    "marca": "TheraBand",
+    "category": "accesorios"
+  },
+  {
+    "id": "18",
+    "nombre": "Medias Pack X3 Under Armour Tech",
+    "precio": 15645,
+    "descripcion": "Pack de 3 medias tobilleras de alto rendimiento",
+    "imagen": "/images/products/lej47fhfhyh3.jpg",
+    "marca": "Under Armour",
+    "category": "accesorios"
+  },
+  {
+    "id": "19",
+    "nombre": "Medias Adidas Performance Runxboost Unisex",
+    "precio": 19999,
+    "descripcion": "Medias de running con amortiguación reforzada",
+    "imagen": "/images/products/43fsd356eterjpg.jpg",
+    "marca": "Adidas",
+    "category": "accesorios"
+  },
+  {
+    "id": "20",
+    "nombre": "Short Adidas Strikers 13 Youth Rojo",
+    "precio": 44999,
+    "descripcion": "Short deportivo con ADI FLEX, ideal para entrenamientos",
+    "imagen": "/images/products/849487fjh5r843.webp",
+    "marca": "Adidas",
+    "category": "vestimenta"
+  }
+]
